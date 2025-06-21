@@ -1,0 +1,1 @@
+Enable "Allow GitHub Actions to create and approve pull requests" setting in repo settings -> Actions -> General or the Action will fail to insufficient permissions to create PRs
